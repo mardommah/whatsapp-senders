@@ -19,7 +19,7 @@ mysql-connector-python==8.0.33
 protobuf==3.20.3
 pycparser==2.21
 pydantic==1.10.8
-PyJWT==2.7.0
+PyJWT==2.15.0
 pyshorteners==1.0.1
 python-dotenv==1.0.0
 PyYAML==6.0
